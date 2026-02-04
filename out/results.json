@@ -1,0 +1,17 @@
+{
+  "seed_len": 64,
+  "n_bits": 256,
+  "trials": 200,
+  "rounds": 10,
+  "correctness_pass_rate": 1.0,
+  "diffusion_avg": 127.49,
+  "diffusion_min": 107,
+  "diffusion_max": 149,
+  "confusion_avg": 127.82,
+  "confusion_min": 103,
+  "confusion_max": 148,
+  "key_collision_count": 0,
+  "key_samples": 2000,
+  "enc_avg_us": 80.02675999887288,
+  "dec_avg_us": 83.13111998140812
+}
